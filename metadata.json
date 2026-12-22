@@ -1,0 +1,6 @@
+{
+  "name": "Swiggy CampusBatch",
+  "description": "Transform fragmented college hostel food orders into intelligent, student-driven delivery batches across Student, Restaurant, and Swiggy Operations views.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
